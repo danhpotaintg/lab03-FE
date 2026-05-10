@@ -11,7 +11,7 @@ export default function Login({ setLoggedInUser }) {
   const handleLogin = async () => {
     try {
       setError(""); 
-      const res = await axios.post("http://localhost:8081/admin/login", {
+      const res = await axios.post("https://rf26sk-8081.csb.app/admin/login", {
         login_name: username,
         password: password 
       });

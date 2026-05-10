@@ -30,7 +30,7 @@ export default function UserPhotos2() {
     try {
       const token = localStorage.getItem("token"); 
       const res = await axios.post(
-        `http://localhost:8081/commentsOfPhoto/${photoId}`,
+        `https://rf26sk-8081.csb.app/commentsOfPhoto/${photoId}`,
         { comment: text }, 
         {
           headers: {
@@ -71,7 +71,7 @@ export default function UserPhotos2() {
         <Card key={photo._id} style={{ marginBottom: "20px" }}>
           <CardMedia
             component="img"
-            image={`http://localhost:8081/images/${photo.file_name}`} 
+            image={`https://rf26sk-8081.csb.app/images/${photo.file_name}`} 
             alt={photo.file_name}
           />
 

@@ -10,7 +10,7 @@ function TopBar({ loggedInUser, setLoggedInUser }) {
 
   const handleLogout = async () => {
     try {
-      await axios.post("http://localhost:8081/admin/logout");
+      await axios.post("https://rf26sk-8081.csb.app/admin/logout");
     } catch (err) {
       console.error("Xảy ra lỗi khi gọi logout hệ thống:", err);
     } finally {
@@ -33,7 +33,7 @@ function TopBar({ loggedInUser, setLoggedInUser }) {
     try {
       const token = localStorage.getItem("token"); 
       
-      await axios.post("http://localhost:8081/photos/new", formData, {
+      await axios.post("https://rf26sk-8081.csb.app/photos/new", formData, {
         headers: {
           "Content-Type": "multipart/form-data", 
           Authorization: `Bearer ${token}` 

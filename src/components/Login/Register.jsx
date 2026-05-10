@@ -34,7 +34,7 @@ export default function Register(){
 
         try {
 
-        const res = await axios.post("http://localhost:8081/admin/register", {
+        const res = await axios.post("https://rf26sk-8081.csb.app/admin/register", {
             login_name: formData.login_name,
             password: formData.password,
             first_name: formData.first_name,
