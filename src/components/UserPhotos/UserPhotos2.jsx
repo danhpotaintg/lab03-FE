@@ -10,7 +10,6 @@ export default function UserPhotos2() {
   const [userPhotoData, setUserPhotoData] = useState([]);
   const [userData, setUserData] = useState(null);
   const [commentInputs, setCommentInputs] = useState({});
-
   useEffect(() => {
     fetchModel(`/user/${userId}`).then((data) => setUserData(data));
     fetchModel(`/photosOfUser/${userId}`).then((data) => setUserPhotoData(data));
@@ -99,7 +98,7 @@ export default function UserPhotos2() {
                   <Typography variant="caption" color="textSecondary">
                     {" - " + new Date(c.date_time).toLocaleString("vi-VN")}
                   </Typography>
-
+                  
                   <Typography variant="body2">{c.comment}</Typography>   
                   <Divider />
                 </div>
